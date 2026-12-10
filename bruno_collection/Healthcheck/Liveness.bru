@@ -1,0 +1,11 @@
+meta {
+  name: Liveness Check
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{base_url}}/healthz/live
+  body: none
+  auth: none
+}

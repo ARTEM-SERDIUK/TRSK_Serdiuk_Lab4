@@ -1,0 +1,21 @@
+﻿meta {
+  name: Create Global Category
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/category/global
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "name": "Food"
+  }
+}

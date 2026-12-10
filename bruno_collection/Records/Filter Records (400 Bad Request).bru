@@ -1,0 +1,16 @@
+﻿meta {
+  name: Filter Records (400 Bad Request)
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{base_url}}/record
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+

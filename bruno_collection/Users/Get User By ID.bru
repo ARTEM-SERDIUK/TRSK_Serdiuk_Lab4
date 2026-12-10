@@ -1,0 +1,16 @@
+﻿meta {
+  name: Get User By ID
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{base_url}}/user/1
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+

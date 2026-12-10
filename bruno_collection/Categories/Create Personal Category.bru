@@ -1,0 +1,23 @@
+﻿meta {
+  name: Create Personal Category
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{base_url}}/category
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+{
+  "name": "Gaming Gear",
+  "user_id": 1
+}
+}
+

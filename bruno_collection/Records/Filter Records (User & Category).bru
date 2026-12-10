@@ -1,0 +1,16 @@
+﻿meta {
+  name: Filter Records (User & Category)
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{base_url}}/record?user_id=1&category_id=1
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
