@@ -1,0 +1,15 @@
+info:
+  name: Filter Records (User & Category)
+  type: http
+  seq: 4
+http:
+  method: GET
+  url: '{{base_url}}/record?user_id=1&category_id=2'
+  params:
+    - name: user_id
+      value: '1'
+      type: query
+    - name: category_id
+      value: '2'
+      type: query
+  auth: inherit

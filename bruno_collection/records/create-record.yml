@@ -1,0 +1,16 @@
+info:
+  name: Create Record
+  type: http
+  seq: 1
+http:
+  method: POST
+  url: '{{base_url}}/record'
+  body:
+    type: json
+    data: |-
+      {
+        "user_id": 1,
+        "category_id": 2,
+        "amount": 150.00
+      }
+  auth: inherit

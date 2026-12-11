@@ -1,0 +1,8 @@
+info:
+  name: Liveness
+  type: http
+  seq: 1
+http:
+  method: GET
+  url: '{{base_url}}/healthz/live'
+  auth: none

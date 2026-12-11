@@ -1,0 +1,8 @@
+info:
+  name: Delete User
+  type: http
+  seq: 4
+http:
+  method: DELETE
+  url: '{{base_url}}/user/1'
+  auth: inherit

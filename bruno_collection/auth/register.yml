@@ -1,0 +1,16 @@
+info:
+  name: Register
+  type: http
+  seq: 1
+http:
+  method: POST
+  url: '{{base_url}}/register'
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Artem Serdiuk",
+        "username": "artem_io41",
+        "password": "Password123!"
+      }
+  auth: none

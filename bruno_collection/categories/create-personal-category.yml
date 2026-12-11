@@ -1,0 +1,15 @@
+info:
+  name: Create Personal Category
+  type: http
+  seq: 2
+http:
+  method: POST
+  url: '{{base_url}}/category'
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Games",
+        "user_id": 1
+      }
+  auth: inherit

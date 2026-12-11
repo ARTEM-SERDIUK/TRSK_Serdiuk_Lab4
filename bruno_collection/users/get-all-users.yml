@@ -1,0 +1,8 @@
+info:
+  name: Get All Users
+  type: http
+  seq: 1
+http:
+  method: GET
+  url: '{{base_url}}/users'
+  auth: inherit

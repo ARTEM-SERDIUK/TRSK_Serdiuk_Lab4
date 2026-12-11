@@ -1,0 +1,14 @@
+info:
+  name: Create Global Category
+  type: http
+  seq: 1
+http:
+  method: POST
+  url: '{{base_url}}/category/global'
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Transport"
+      }
+  auth: inherit

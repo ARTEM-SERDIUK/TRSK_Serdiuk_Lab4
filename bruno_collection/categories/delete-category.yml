@@ -1,0 +1,8 @@
+info:
+  name: Delete Category
+  type: http
+  seq: 5
+http:
+  method: DELETE
+  url: '{{base_url}}/category/1'
+  auth: inherit

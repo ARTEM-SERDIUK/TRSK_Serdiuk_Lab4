@@ -1,0 +1,22 @@
+info:
+  name: Login
+  type: http
+  seq: 2
+http:
+  method: POST
+  url: '{{base_url}}/login'
+  body:
+    type: json
+    data: |-
+      {
+        "username": "artem_io41",
+        "password": "Password123!"
+      }
+  auth: none
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        if (res.status === 200 && res.body.access_token) {
+          bru.setEnvVar("token", res.body.access_token);
+        }

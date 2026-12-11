@@ -1,0 +1,14 @@
+info:
+  name: Update User Role
+  type: http
+  seq: 3
+http:
+  method: PATCH
+  url: '{{base_url}}/user/1/role'
+  body:
+    type: json
+    data: |-
+      {
+        "role": "admin"
+      }
+  auth: inherit
